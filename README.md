@@ -47,6 +47,7 @@ The analysis notebooks are systematically organized using a specific prefix that
 | `SE_2026_Aditivo_Atividade_Entrada.ipynb` | Extra Classes | Socioemotional Diagnostic Evaluation (Baseline/Entry) Analysis related to the groups of the contract addendum |
 | `SE_2026_Aditivo_Formativa_1.ipynb` | Regular Classes | Formativa 1 Assessment Analysis related to the groups of the contract addendum |
 | `SE_2026_Aditivo_Formativa_2.ipynb` | Regular Classes | Formativa 2 Assessment Analysis related to the groups of the contract addendum |
+| `SE_2026_Aditivo_Formativa_3.ipynb` | Regular Classes | Formativa 3 Assessment Analysis related to the groups of the contract addendum |
 
 ### 🛠️ Auxiliary and Infrastructure Files
 * `PBA SE.code-workspace`: VS Code workspace configuration file.
@@ -143,6 +144,7 @@ Os notebooks de análise estão organizados sistematicamente utilizando um prefi
 | `SE_2026_Aditivo_Atividade_Entrada.ipynb` | Turmas Extras | Análise da Avaliação Diagnóstica (Linha de Base/Entrada) e Socioemocional de Entrada para turmas do aditivo de contrato |
 | `SE_2026_Aditivo_Formativa_1.ipynb` | Turmas Regulares | Análise de Atividade Formativa 1 para turmas do aditivo de contrato |
 | `SE_2026_Aditivo_Formativa_2.ipynb` | Turmas Regulares | Análise de Atividade Formativa 2 para turmas do aditivo de contrato |
+| `SE_2026_Aditivo_Formativa_3.ipynb` | Turmas Regulares | Análise de Atividade Formativa 3 para turmas do aditivo de contrato |
 
 ### 🛠️ Arquivos Auxiliares e de Infraestrutura
 * `PBA SE.code-workspace`: Arquivo de configuração do espaço de trabalho (workspace) do VS Code.
